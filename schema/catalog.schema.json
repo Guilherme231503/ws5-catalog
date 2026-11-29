@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/schema/catalog.schema.json",
+  "title": "Windows Station Store catalog",
+  "type": "object",
+  "required": ["format", "name", "entries"],
+  "properties": {
+    "format": { "const": 1 },
+    "name": { "type": "string" },
+    "updated": { "type": "integer", "description": "Unix time of the last change" },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "name"],
+        "properties": { "id": { "type": "string" }, "name": { "type": "string" } }
+      }
+    },
+    "entries": { "type": "array", "items": { "$ref": "#/$defs/entry" } }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": ["id", "name", "kind", "versions"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9._-]+$" },
+        "name": { "type": "string" },
+        "kind": { "enum": ["game", "app"] },
+        "publisher": { "type": "string" },
+        "categories": { "type": "array", "items": { "type": "string" } },
+        "description": { "type": "string" },
+        "age_rating": { "type": "string" },
+        "artwork": {
+          "type": "object",
+          "properties": {
+            "icon": { "type": "string" },
+            "cover": { "type": "string" },
+            "hero": { "type": "string" },
+            "logo": { "type": "string" },
+            "grid": { "type": "string", "description": "920x430 SteamGridDB-style grid" }
+          }
+        },
+        "license": {
+          "type": "object",
+          "properties": {
+            "mode": { "enum": ["free", "required", "included"] },
+            "price": { "type": "string" },
+            "url": { "type": "string" }
+          }
+        },
+        "versions": { "type": "array", "items": { "$ref": "#/$defs/version" } }
+      }
+    },
+    "version": {
+      "type": "object",
+      "required": ["version", "package_url", "sha256"],
+      "properties": {
+        "version": { "type": "string" },
+        "released": { "type": "integer" },
+        "notes": { "type": "string" },
+        "package_url": { "type": "string" },
+        "size": { "type": "integer" },
+        "sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "predownload": { "type": "boolean" },
+        "release_at": { "type": "integer" },
+        "release_patch_url": { "type": "string" },
+        "release_patch_sha256": { "type": "string" }
+      }
+    }
+  }
+}

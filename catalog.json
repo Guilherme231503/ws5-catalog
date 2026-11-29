@@ -1,0 +1,32 @@
+{
+  "categories": [
+    {
+      "id": "action",
+      "name": "Action"
+    },
+    {
+      "id": "adventure",
+      "name": "Adventure"
+    },
+    {
+      "id": "racing",
+      "name": "Racing"
+    },
+    {
+      "id": "puzzle",
+      "name": "Puzzle"
+    },
+    {
+      "id": "media",
+      "name": "Media"
+    },
+    {
+      "id": "tools",
+      "name": "Tools"
+    }
+  ],
+  "entries": [],
+  "format": 1,
+  "name": "Windows Station Store",
+  "updated": 1795920534
+}
