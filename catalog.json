@@ -25,8 +25,45 @@
       "name": "Tools"
     }
   ],
-  "entries": [],
+  "entries": [
+    {
+      "age_rating": "12+",
+      "artwork": {
+        "cover": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/ws5.youtube/cover.png",
+        "grid": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/ws5.youtube/grid.png",
+        "hero": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/ws5.youtube/hero.png",
+        "icon": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/ws5.youtube/icon_512x.png",
+        "logo": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/ws5.youtube/logo.png"
+      },
+      "categories": [
+        "media"
+      ],
+      "description": "Watch YouTube natively on Windows Station 5: trending, categories, search, channels and playlists with a controller-first player. Square play/pause, L1/R1 seek, L2/R2 volume, Triangle theater mode.",
+      "id": "ws5.youtube",
+      "kind": "app",
+      "license": {
+        "mode": "free",
+        "price": "",
+        "url": ""
+      },
+      "name": "YouTube",
+      "publisher": "Google LLC",
+      "versions": [
+        {
+          "package_url": "https://github.com/Guilherme231503/ws5-catalog/releases/download/ws5.youtube-1.0.6/ws5.youtube.wexe",
+          "predownload": false,
+          "release_at": 0,
+          "release_patch_sha256": "",
+          "release_patch_url": "",
+          "released": 1796088338,
+          "sha256": "4a70c6d611b984a1bdba899f022093edcfec664e36b2e8f9eb78745879a87dcc",
+          "size": 2304265,
+          "version": "1.0.6"
+        }
+      ]
+    }
+  ],
   "format": 1,
   "name": "Windows Station Store",
-  "updated": 1795920534
+  "updated": 1796088338
 }
