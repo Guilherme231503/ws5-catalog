@@ -70,11 +70,22 @@
           "sha256": "eee849c77cc3b6eb4d121cbbb0462dbbfacff9dd7e11208e086f80ee7ea14ff9",
           "size": 2306595,
           "version": "1.0.8"
+        },
+        {
+          "package_url": "https://github.com/Guilherme231503/ws5-catalog/releases/download/ws5.youtube-1.0.10/ws5.youtube.wexe",
+          "predownload": false,
+          "release_at": 0,
+          "release_patch_sha256": "",
+          "release_patch_url": "",
+          "released": 1796136102,
+          "sha256": "e3da6b0296d09747b11752d0cf159e312baf112a439f4e778c098fb239d2ae03",
+          "size": 2305885,
+          "version": "1.0.10"
         }
       ]
     }
   ],
   "format": 1,
   "name": "Windows Station Store",
-  "updated": 1796134043
+  "updated": 1796136102
 }
