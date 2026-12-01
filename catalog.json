@@ -55,9 +55,9 @@
           "release_at": 0,
           "release_patch_sha256": "",
           "release_patch_url": "",
-          "released": 1796088338,
-          "sha256": "4a70c6d611b984a1bdba899f022093edcfec664e36b2e8f9eb78745879a87dcc",
-          "size": 2304265,
+          "released": 1796133954,
+          "sha256": "62dc0d5f3d4ae218b1202c08214d673a6811582dcc8ae24fa540a5180143f807",
+          "size": 2306595,
           "version": "1.0.6"
         }
       ]
@@ -65,5 +65,5 @@
   ],
   "format": 1,
   "name": "Windows Station Store",
-  "updated": 1796088338
+  "updated": 1796133954
 }
