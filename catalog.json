@@ -105,9 +105,44 @@
           "version": "1.0.12"
         }
       ]
+    },
+    {
+      "age_rating": "Teen",
+      "artwork": {
+        "cover": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/com.roblox.roblox/cover.png",
+        "hero": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/com.roblox.roblox/hero.png",
+        "icon": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/com.roblox.roblox/icon_512x.png",
+        "logo": "https://raw.githubusercontent.com/Guilherme231503/ws5-catalog/main/apps/com.roblox.roblox/logo.png"
+      },
+      "categories": [
+        "sandbox"
+      ],
+      "description": "Roblox, a free online platform for games and user-created experiences.",
+      "id": "com.roblox.roblox",
+      "kind": "game",
+      "license": {
+        "mode": "free",
+        "price": "",
+        "url": ""
+      },
+      "name": "Roblox",
+      "publisher": "Roblox Corporation",
+      "versions": [
+        {
+          "package_url": "https://github.com/Guilherme231503/ws5-catalog/releases/download/com.roblox.roblox-1.0.1/Roblox-1.0.1.ws5",
+          "predownload": false,
+          "release_at": 0,
+          "release_patch_sha256": "",
+          "release_patch_url": "",
+          "released": 1796158033,
+          "sha256": "b9e1ba88f6a1d42b324574e90be9f0b3c0548811f6b91033fc343e42c4a01d49",
+          "size": 240090899,
+          "version": "1.0.1"
+        }
+      ]
     }
   ],
   "format": 1,
   "name": "Windows Station Store",
-  "updated": 1796141977
+  "updated": 1796158034
 }
